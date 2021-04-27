@@ -1,7 +1,7 @@
 ### Identificación
 | Campo | Información |
 | ------------- | ------------- |
-| Autor  | Stiven Rodriguez -   |
+| Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar una actividad  |
 | Descripción  | Persistir la información de  nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
 | Datos de entrada  |  Nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
@@ -15,11 +15,17 @@
 ### Flujo
 | Actor | Sistema |
 | ------------- | ------------- |
-| Autor  | Contenido de la celda  |
-| Nombre  | Contenido de la celda  |
+| 1. Registrar los datos entrada  | Contenido de la celda  |
+| 2. Hacer click sobre el botón "Guardar"  | 3. Validar que los campos de entrada no estén vacíos  |
+|   | 4. Validar que las fechas sean mayores a la fecha inicial del proyecto y menores a la fecha fin del proyecto  |
+|   | 5. Persistir la información, y devolver un mensaje de éxito.  |
+|   | 6. Mostrar en pantalla el mensaje de éxito.  |
+| 7. Hacer click sobre el botón "Salir"  | 8. Mostrar en pantalla mensaje de confirmación de salida |
+|   | 9. salir |
 
 ### Excepciones
 | Paso | Solución |
 | ------------- | ------------- |
-| Autor  | Contenido de la celda  |
-| Nombre  | Contenido de la celda  |
+| 3. Los campos no son vacíos  | 3.1 No almaceno  |
+|  | 3.2 Mensaje de pantalla "Datos vacíos"  |
+|  | 3.3 Volver a la pantalla de almacenar  |
