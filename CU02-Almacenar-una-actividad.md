@@ -1,16 +1,16 @@
 ### Identificación
 | Campo | Información |
 | ------------- | ------------- |
-| Autor  | Contenido de la celda  |
-| Nombre  | Contenido de la celda  |
-| Descripción  | Contenido de la celda  |
-| Datos de entrada  | Contenido de la celda  |
-| Datos de salida  | Contenido de la celda  |
-| Actor  | Contenido de la celda  |
-| Requerimiento base  | Contenido de la celda  |
-| Precondiciones  | Contenido de la celda  |
-| Postcondiciones  | Contenido de la celda  |
-| Mockup  | Contenido de la celda  |
+| Autor  | Stiven Rodriguez -   |
+| Nombre  | Almacenar una actividad  |
+| Descripción  | Persistir la información de  nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
+| Datos de entrada  |  Nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
+| Datos de salida  | N/A  |
+| Actor  | Usuario  |
+| Requerimiento base  | RQ03  |
+| Precondiciones  | Cargar un proyecto previamente  |
+| Postcondiciones  | Regresar a la pantalla de inicio  |
+| Mockup  |   |
 
 ### Flujo
 | Actor | Sistema |
