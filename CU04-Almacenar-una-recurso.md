@@ -10,7 +10,7 @@
 | Requerimiento base  | Contenido de la celda  |
 | Precondiciones  | Contenido de la celda  |
 | Postcondiciones  | Contenido de la celda  |
-| Mockup  | Contenido de la celda  |
+| Mockup  | ![Dem4](https://user-images.githubusercontent.com/52792235/116619957-c7af8980-a906-11eb-9f27-7fb33a3bdce3.png)  |
 
 ### Flujo
 | Actor | Sistema |
