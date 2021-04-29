@@ -3,13 +3,13 @@
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar una actividad  |
-| Descripción  | Persistir la información de  nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
+| Descripción  | Persistir la información de  una actividad al asociarla con un proyecto.|
 | Datos de entrada  |  Nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ03  |
 | Precondiciones  | Cargar un proyecto previamente  |
-| Postcondiciones  | Regresar a la pantalla de inicio  |
+| Postcondiciones  | Regresar a la pantalla de proyecto  |
 | Mockup  |  ![Dem2](https://user-images.githubusercontent.com/52792235/116618839-3db2f100-a905-11eb-9213-8501e18b9087.png) |
 
 ### Flujo
