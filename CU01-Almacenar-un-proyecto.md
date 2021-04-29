@@ -4,7 +4,7 @@
 | Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar un proyecto  |
 | Descripción  | Persistir la información al momento de crear un proyecto. |
-| Datos de entrada  | nombre, persona encargada, fecha de inicio, descripción general |
+| Datos de entrada  | nombre, persona encargada, fecha de inicio, facha fin,  descripción general y Recursos |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ01  |
