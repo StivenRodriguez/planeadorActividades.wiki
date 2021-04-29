@@ -10,7 +10,7 @@
 | Requerimiento base  | RQ06  |
 | Precondiciones  | N/A  |
 | Postcondiciones  | Regresar a la pantalla de proyecto  |
-| Mockup  |![Dem4](https://user-images.githubusercontent.com/52792235/116623467-e401f500-a90b-11eb-9b01-aac947e7a4c2.png)|
+| Mockup  |![Dem9](https://user-images.githubusercontent.com/52792235/116629177-47912000-a916-11eb-8fd7-a66ea6521669.png)|
 
 ### Flujo
 | Actor | Sistema |
