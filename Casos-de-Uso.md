@@ -2,5 +2,7 @@
 
 | Código | Nombre corto | Prioridad |
 | ------------- | ------------- | ------------ |
-| CU01  | Contenido de la celda  | Alta
-| CU02  | Contenido de la celda  | Alta
+| [CU01](CU01-Almacenar-un-proyecto) | Almacenar un proyecto  | Media
+| [CU02](CU02-Almacenar-una-actividad)  | Almacenar una actividad  | Media
+| [CU03](CU03-Almacenar-una-tarea)  | Almacenar una tarea  | Media
+| [CU04](CU04-Almacenar-una-recurso)  | Almacenar una recurso  | Media
