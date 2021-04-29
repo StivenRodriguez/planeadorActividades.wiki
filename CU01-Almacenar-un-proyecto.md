@@ -10,7 +10,7 @@
 | Requerimiento base  | RQ01  |
 | Precondiciones  | Cargar recursos previamente  |
 | Postcondiciones  | Regresar a la pantalla de inicio  |
-| Mockup  |   |
+| Mockup  |  ![Captura de Pantalla 2021-04-27 a la(s) 5 52 27 p  m](https://user-images.githubusercontent.com/52792235/116618197-5a9af480-a904-11eb-85c4-abe69507d8f3.png)|
 
 ### Flujo
 | Actor | Sistema |
