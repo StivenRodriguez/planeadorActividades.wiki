@@ -9,7 +9,7 @@
 | Actor  | Usuario  |
 | Requerimiento base  | RQ06  |
 | Precondiciones  | N/A  |
-| Postcondiciones  | Regresar a la pantalla de inicio  |
+| Postcondiciones  | Regresar a la pantalla de proyecto  |
 | Mockup  |![Dem4](https://user-images.githubusercontent.com/52792235/116623467-e401f500-a90b-11eb-9b01-aac947e7a4c2.png)|
 
 ### Flujo
