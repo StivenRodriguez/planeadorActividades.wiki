@@ -10,12 +10,12 @@
 | Requerimiento base  | RQ01  |
 | Precondiciones  | N/A  |
 | Postcondiciones  | Regresar a la pantalla de inicio  |
-| Mockup  |![Dem1](https://user-images.githubusercontent.com/52792235/116618741-13613380-a905-11eb-8463-51d353e0fb01.png)|
+| Mockup  |![Dem4](https://user-images.githubusercontent.com/52792235/116623467-e401f500-a90b-11eb-9b01-aac947e7a4c2.png)|
 
 ### Flujo
 | Actor | Sistema |
 | ------------- | ------------- |
-| 1. Registrar los datos entrada  | Contenido de la celda  |
+| 1. Registrar los datos entrada  |  |
 | 2. Hacer click sobre el botón "Guardar"  | 3. Validar que los campos de entrada no estén vacíos  |
 |   | 4. Persistir la información, y devolver un mensaje de éxito.  |
 |   | 5. Mostrar en pantalla el mensaje de éxito.  |
