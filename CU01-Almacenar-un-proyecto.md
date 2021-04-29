@@ -10,7 +10,7 @@
 | Requerimiento base  | RQ01  |
 | Precondiciones  | Cargar recursos previamente  |
 | Postcondiciones  | Regresar a la pantalla de inicio  |
-| Mockup  |![Dem6](https://user-images.githubusercontent.com/52792235/116626559-119d6d00-a911-11eb-8cb9-0590ae74fb41.png)|
+| Mockup  | ![Dem6](https://user-images.githubusercontent.com/52792235/116626559-119d6d00-a911-11eb-8cb9-0590ae74fb41.png)|
 
 ### Flujo
 | Actor | Sistema |
