@@ -15,7 +15,7 @@
 ### Flujo
 | Actor | Sistema |
 | ------------- | ------------- |
-| 1. Registrar los datos entrada  | Contenido de la celda  |
+| 1. Registrar los datos entrada  |  |
 | 2. Hacer click sobre el botón "Guardar"  | 3. Validar que los campos de entrada no estén vacíos  |
 |   | 4. Validar que las fechas sean mayores que a hoy  |
 |   | 5. Persistir la información, y devolver un mensaje de éxito.  |
