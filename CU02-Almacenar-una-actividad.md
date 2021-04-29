@@ -10,7 +10,7 @@
 | Requerimiento base  | RQ03  |
 | Precondiciones  | Cargar un proyecto previamente  |
 | Postcondiciones  | Regresar a la pantalla de inicio  |
-| Mockup  |   |
+| Mockup  |  ![Dem2](https://user-images.githubusercontent.com/52792235/116618839-3db2f100-a905-11eb-9213-8501e18b9087.png) |
 
 ### Flujo
 | Actor | Sistema |
