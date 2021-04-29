@@ -16,12 +16,14 @@
 | Actor | Sistema |
 | ------------- | ------------- |
 | 1. Registrar los datos entrada  |   |
-| 2. Hacer click sobre el botón "Guardar"  | 3. Validar que los campos de entrada no estén vacíos  |
-|   | 4. Validar que las fechas sean mayores a la fecha inicial del proyecto y menores a la fecha fin del proyecto  |
-|   | 5. Persistir la información, y devolver un mensaje de éxito.  |
-|   | 6. Mostrar en pantalla el mensaje de éxito.  |
-| 7. Hacer click sobre el botón "Salir"  | 8. Mostrar en pantalla mensaje de confirmación de salida |
-|   | 9. salir |
+| 2. Hacer click sobre el botón de "Tareas"  |  3. Abrir pantalla de almacenar tareas |
+| 4. Hacer click sobre el botón "Guardar"  | 5. Validar que los campos de entrada no estén vacíos  |
+|   | 6. Validar que las fechas sean mayores a la fecha inicial del proyecto y menores a la fecha fin del proyecto  |
+|   | 7 Validar que exista al menos una tarea asociada
+|   | 8. Persistir la información, y devolver un mensaje de éxito.  |
+|   | 9. Mostrar en pantalla el mensaje de éxito.  |
+| 10. Hacer click sobre el botón "Salir"  | 11. Mostrar en pantalla mensaje de confirmación de salida |
+|   | 12. salir |
 
 ### Excepciones
 | Paso | Solución |
