@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar recursos  |
-| Descripción  | Persistir la información de nombre completo, un cargo y un correo electrónico.  |
+| Descripción  | Persistir la información al asociar un usuarios a un proyecto para su posterior asignación en una actividad o una tarea.  |
 | Datos de entrada  | nombre completo, cargo y correo electrónico  |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
