@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar un proyecto  |
-| Descripción  | Persistir la información de nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto. En dicha ventana también deben de haber dos botones, uno para guardar la información digitada por el usuario y otro para salir de esta ventana en caso de que se haya elegido esta opción erróneamente.  |
+| Descripción  | Persistir la información de nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto.  |
 | Datos de entrada  | nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto  |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
