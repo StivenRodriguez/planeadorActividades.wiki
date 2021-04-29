@@ -2,15 +2,15 @@
 | Campo | Información |
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
-| Nombre  | Almacenar una actividad  |
-| Descripción  | Persistir la información de  nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
-| Datos de entrada  |  Nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
+| Nombre  | Almacenar una tarea  |
+| Descripción  | Persistir la información de  nombre de la tarea, fecha propuesta para iniciar, duración de la, nombre del responsable y descripción de la tarea.  |
+| Datos de entrada  |  Nombre de latarea, fecha propuesta para iniciar la tarea, duración de la tarea, nombre del responsable y descripción de la tarea.  |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ03  |
-| Precondiciones  | Cargar un proyecto previamente  |
+| Requerimiento base  | RQ04  |
+| Precondiciones  | Cargar una actividad previamente  |
 | Postcondiciones  | Regresar a la pantalla de inicio  |
-| Mockup  |  ![Dem2](https://user-images.githubusercontent.com/52792235/116618839-3db2f100-a905-11eb-9213-8501e18b9087.png) |
+| Mockup  |  ![Dem3](https://user-images.githubusercontent.com/52792235/116622497-67224b80-a90a-11eb-8b1a-a74ee8283a2e.png) |
 
 ### Flujo
 | Actor | Sistema |
