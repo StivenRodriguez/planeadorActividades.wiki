@@ -17,7 +17,7 @@
 | ------------- | ------------- |
 | 1. Registrar los datos entrada  |  |
 | 2. Hacer click sobre el botón "Guardar"  | 3. Validar que los campos de entrada no estén vacíos  |
-|   | 4. Validar que las fechas sean mayores que a hoy  |
+|   | 4. Validar que las fechas sean mayores que al día de hoy. |
 |   | 5. Persistir la información, y devolver un mensaje de éxito.  |
 |   | 6. Mostrar en pantalla el mensaje de éxito.  |
 | 7. Hacer click sobre el botón "Salir"  | 8. Mostrar en pantalla mensaje de confirmación de salida |
