@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
 | Nombre  | Almacenar una actividad  |
-| Descripción  | Persistir la información de  una actividad al asociarla con un proyecto. El responsable se debe seleccionar de los recursos cargados previamente al momento de haber sido creado el proyecto|
+| Descripción  | Se debe persistir la información principal de  una actividad ser asociada a un proyecto. El responsable se debe seleccionar de los recursos cargados previamente al momento de haber sido creado el proyecto|
 | Datos de entrada  |  Nombre de la actividad, fecha propuesta para iniciar la actividad, duración de la actividad, nombre del responsable y descripción de la actividad.  |
 | Datos de salida  | N/A  |
 | Actor  | Usuario  |
