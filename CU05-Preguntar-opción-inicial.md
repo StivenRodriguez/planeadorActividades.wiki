@@ -2,7 +2,7 @@
 | Campo | Información |
 | ------------- | ------------- |
 | Autor  | Stiven Rodriguez - 24/04/2021  |
-| Nombre  | Preguntar opción inicial  |
+| Nombre  | Mostrar dialogo usuario  |
 | Descripción  | Mostrar al usuario por medio de una ventana emergente si desea crear un nuevo proyecto o quiere continuar con uno existente, esto en con el fin de brindar comodidad al usuario. Si el usuario decide abrir un proyecto se mostraran los proyectos creados recientemente de lo contrario creara uno nuevo. |
 | Datos de entrada  | nombre, persona encargada, fecha de inicio, facha fin,  descripción general y Recursos |
 | Datos de salida  | N/A  |
