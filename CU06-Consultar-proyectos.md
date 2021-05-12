@@ -16,7 +16,7 @@
 | Actor | Sistema |
 | ------------- | ------------- |
 | 1. Consultar los proyectos al cargar el formulario  |  |
-| 2. Hacer click sobre el botón "Editar" de cada registro  |  |
+| 2. Hacer click sobre el botón "Editar" de cada registro  |  3. Abrir el formulario de Crear proyecto con la información asociada|
 |   | 3. Abrir pantalla de detalle del proyecto  |
 | 4. Hacer click sobre el botón "Salir"  | 5. Mostrar en pantalla mensaje de confirmación de salida |
 |   | 6. salir |
