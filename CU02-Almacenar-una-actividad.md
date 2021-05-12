@@ -23,7 +23,7 @@
 |   | 8. Persistir la información, y devolver un mensaje de éxito.  |
 |   | 9. Mostrar en pantalla el mensaje de éxito.  |
 | 10. Hacer click sobre el botón "Salir"  | 11. Mostrar en pantalla mensaje de confirmación de salida |
-|   | 12. salir |
+|   | 12. Salir |
 
 ### Excepciones
 | Paso | Solución |
