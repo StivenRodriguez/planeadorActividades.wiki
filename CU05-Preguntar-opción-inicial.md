@@ -18,7 +18,7 @@
 | 1. Hacer click sobre el botón "Crear proyecto"  |  |
 |   | 2. Abrir pantalla crear proyecto  |
 | 3. Hacer click sobre el botón "Abrir proyecto"  |  |
-|   | 4. Abrir pantalla detalle proyectos |
+|   | 4. Abrir pantalla consultar proyectos |
 
 
 ### Excepciones
