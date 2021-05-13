@@ -8,3 +8,4 @@
 | [CU04](CU04-Almacenar-un-recurso)  | Almacenar un recurso  | Media
 | [CU05](CU05-Preguntar-opción-inicial) | Mostrar dialogo usuario | Media
 | [CU06](CU06-Consultar-proyectos) | Consultar proyectos | Media
+| [CU07](CU07-Consultar-actividades) | Consultar actividades | alta
