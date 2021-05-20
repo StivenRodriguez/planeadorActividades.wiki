@@ -1,8 +1,8 @@
 ### Listado general de casos de uso
 
-| Código | Nombre corto | Prioridad |
-| ------------- | ------------- | ------------ |
-| [CU01](CU01-Almacenar-un-proyecto) | Almacenar un proyecto  | Media
+| Código | Nombre corto | Prioridad |Estado |
+| ------------- | ------------- | ------------ | ------------ |
+| [CU01](CU01-Almacenar-un-proyecto) | Almacenar un proyecto  | Media | Desarrollo
 | [CU02](CU02-Almacenar-una-actividad)  | Almacenar una actividad  | Media
 | [CU03](CU03-Almacenar-una-tarea)  | Almacenar una tarea  | Media
 | [CU04](CU04-Almacenar-un-recurso)  | Almacenar un recurso  | Media
